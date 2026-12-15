@@ -1,0 +1,12 @@
+{
+  "schema_version": 1,
+  "status": "awaiting_first_buffer_connection",
+  "generated_at": null,
+  "published_posts": [],
+  "upcoming_scheduled_posts": [],
+  "metrics_summary": {},
+  "notes": [
+    "Metrics not yet retrieved.",
+    "Missing values must be reported as unavailable, not zero."
+  ]
+}
